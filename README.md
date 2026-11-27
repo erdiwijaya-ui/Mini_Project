@@ -1,13 +1,17 @@
 **Junior Data Analyst Mini Project: TheLook E-commerce**
+
 Proyek mini analisis data berbasis **SQL** yang mensimulasikan tugas sehari-hari seorang **Junior Data Analyst** di **TheLook E-commerce**. Analisis ini berfokus pada analisis produk, identifikasi produk premium, evaluasi kategori produk, pesanan pelanggan, dan analisis penjualan per kategori untuk menghasilkan rekomendasi bisnis yang berbasis data (*data-driven insights*).
 
 **Tujuan Project**
+
 Sebagai **Junior Data Analyst** di **TheLook E-Commerce**, proyek ini bertujuan untuk membantu tim bisnis (Product, Marketing, CRM, dan Business Manager) dalam memahami katalog produk yang dijual, perilaku pesanan pelanggan, serta mengidentifikasi kategori produk yang memberikan kontribusi pendapatan terbesar.
 Hasil dari analisis berbasis SQL ini diharapkan dapat menjadi landasan pengambilan keputusan berbasis data (data-driven decision making) untuk strategi inventaris, kampanye pemasaran produk premium, dan retensi pelanggan.
 
 **Dataset**
+
 Analisis ini menggunakan dataset publik yang tersedia di **Google BigQuery**:
 Sumber Dataset : [bigquery-public-data.thelook_ecommerce](https://console.cloud.google.com/bigquery?authuser=2&project=my-project-okt2026&ws=!1m18!1m5!4m3!1sbigquery-public-data!2sthelook_ecommerce!3sorders!23sRESOURCE_LIST!1m6!12m5!1m3!1smy-project-okt2026!2sasia-southeast2!3s8f423d3c-3f6e-4daa-afed-de4b25dda4de!2e1!1m4!3m2!1sbigquery-public-data!2sthelook_ecommerce!23sTREE_NODE_SELECTION)
+
 Tabel yang digunakan : 
 1.	**products**: berisi informasi detail mengenai katalog produk (ID, nama, kategori, departemen, merek, harga retail, dll.).
 2.	**users**: berisi data profil pelanggan (ID pelanggan, nama depan, nama belakang, demografi, dll.).
@@ -36,6 +40,7 @@ Pertanyaan Bisnis: Kategori produk apa yang menghasilkan total nilai penjualan (
 Pendekatan SQL: Menggabungkan tabel order_items dan products (JOIN pada product_id), lalu menghitung SUM(sale_price) yang dikelompokkan berdasarkan category dan diurutkan dari nilai pendapatan tertinggi.
 
 **Insight**
+
 Berdasarkan eksplorasi dan analisis data menggunakan Google BigQuery, berikut adalah rangkuman temuan utama (insights) dan rekomendasi strategis:
 1.	Dominasi Kategori Pakaian (Apparel) pada Katalog & Pendapatan:
 
