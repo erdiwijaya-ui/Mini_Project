@@ -7,7 +7,7 @@ Hasil dari analisis berbasis SQL ini diharapkan dapat menjadi landasan pengambil
 
 **Dataset**
 Analisis ini menggunakan dataset publik yang tersedia di **Google BigQuery**:
-Sumber Dataset : [bigquery-public-data.thelook_ecommerce] (https://console.cloud.google.com/bigquery?authuser=2&project=my-project-okt2026&ws=!1m18!1m5!4m3!1sbigquery-public-data!2sthelook_ecommerce!3sorders!23sRESOURCE_LIST!1m6!12m5!1m3!1smy-project-okt2026!2sasia-southeast2!3s8f423d3c-3f6e-4daa-afed-de4b25dda4de!2e1!1m4!3m2!1sbigquery-public-data!2sthelook_ecommerce!23sTREE_NODE_SELECTION)
+Sumber Dataset : [bigquery-public-data.thelook_ecommerce](https://console.cloud.google.com/bigquery?authuser=2&project=my-project-okt2026&ws=!1m18!1m5!4m3!1sbigquery-public-data!2sthelook_ecommerce!3sorders!23sRESOURCE_LIST!1m6!12m5!1m3!1smy-project-okt2026!2sasia-southeast2!3s8f423d3c-3f6e-4daa-afed-de4b25dda4de!2e1!1m4!3m2!1sbigquery-public-data!2sthelook_ecommerce!23sTREE_NODE_SELECTION)
 Tabel yang digunakan : 
 1.	**products**: berisi informasi detail mengenai katalog produk (ID, nama, kategori, departemen, merek, harga retail, dll.).
 2.	**users**: berisi data profil pelanggan (ID pelanggan, nama depan, nama belakang, demografi, dll.).
@@ -16,7 +16,7 @@ Tabel yang digunakan :
 
 
 **Pertanyaan Bisnis**
-[view query] (Mini_Project.sql)
+[view query](Mini_Project.sql)
 
 1.	Analisis Karakteristik Produk (Tim Product)
 Pertanyaan Bisnis: Seperti apa karakteristik umum dari 20 produk pertama yang dijual?
